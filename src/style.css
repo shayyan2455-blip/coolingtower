@@ -1,0 +1,33 @@
+:root { --ink:#0d2b36; --mist:#e8f1f2; --hot:#c2491d; --cold:#0a6c91; --air:#5b7f78; --line:#c5d9dc; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--mist); color:var(--ink); font-family:Archivo, system-ui, sans-serif; }
+main { max-width:62rem; margin:auto; padding:2.5rem 1.25rem; display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr)); align-items:start; }
+header, footer { grid-column:1/-1; }
+h1 { font-size:clamp(2rem,6vw,3.5rem); font-stretch:125%; line-height:1.05; margin:0 0 .5rem; }
+h2 { margin:0; font-size:1rem; }
+form, section { background:#fff; border-radius:1rem; padding:1.5rem; }
+form { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+label { display:grid; gap:.35rem; font-size:.85rem; font-weight:600; align-content:end; }
+label:first-child, button, small { grid-column:1/-1; }
+.pair { display:flex; gap:.5rem; }
+input, select, button { font:inherit; font-size:1rem; padding:.7rem; border-radius:.5rem; border:1px solid var(--line); min-width:0; background:#fff; color:var(--ink); }
+.pair input { flex:1; }
+.inlet input { border-left:5px solid var(--hot); }
+.outlet input { border-left:5px solid var(--cold); }
+.wetBulb input { border-left:5px solid var(--air); }
+button { background:var(--ink); color:#fff; border:0; font-weight:700; cursor:pointer; }
+:focus-visible { outline:3px solid var(--cold); outline-offset:2px; }
+.big { font-size:4.5rem; font-weight:800; font-stretch:75%; margin:.25rem 0 1rem; }
+.big span { font-size:1.5rem; }
+.ladder { list-style:none; padding:0; }
+.ladder li { border-left:6px solid; padding:.4rem .8rem; }
+.ladder .inlet { border-color:var(--hot); }
+.ladder .outlet { border-color:var(--cold); }
+.ladder .wetBulb { border-color:var(--air); }
+.ladder .gap { border-color:var(--line); font-size:.85rem; padding-block:.8rem; }
+.ladder b { display:inline-block; min-width:5.5rem; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:.55rem 0; border-bottom:1px solid var(--line); }
+.error { color:var(--hot); font-weight:600; }
+.empty, footer, small { color:var(--air); }
+footer { font-size:.85rem; }
