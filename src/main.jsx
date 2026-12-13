@@ -68,7 +68,7 @@ function App() {
           )}
         </>)}
       </section>
-      <footer>Calculation method by Wanchai Asvapoositkul, Thai Cooling Tower Company.</footer>
+      <footer>Calculation method by Liberal Tech.</footer>
     </main>
   );
 }
